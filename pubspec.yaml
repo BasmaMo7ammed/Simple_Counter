@@ -1,4 +1,4 @@
-nname: simple_counter
+name: simple_counter
 description: A simple Flutter counter application.
 publish_to: 'none'
 
